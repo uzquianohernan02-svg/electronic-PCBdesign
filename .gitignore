@@ -1,6 +1,5 @@
 # Client documents are kept out of the repository
-*.pdf
-*.docx
+
 !SNB-1_Segment_Node_Board_Design.pdf
 # Generated intermediates
 __pycache__/
